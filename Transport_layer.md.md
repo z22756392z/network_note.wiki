@@ -41,8 +41,11 @@
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;向』(Connection Oriented)的傳輸協定
 	
 同步傳輸(Synchronous Transmission)
+
 可靠的(Reliable)傳輸協定
+
 較無效率的(Inefficient)傳輸協定
+
 流量控制(Flow Control)
 			
 * UDP:
