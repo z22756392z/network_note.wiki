@@ -7,17 +7,17 @@
 
 a protocol:	 a standard for people to follow. For if we use different lanuage it is hard to communicate. Therefore protocols are needed.
 
-TCP/IP:(as mention before, there are lots of)
+ex: TCP/IP:(there are lots of inside it)
 
 	IP:	internet protocal.	Find a suitable path to communicate.
 
 	˙Addressing
 	˙routing
-	IP{	IPv4	32bits		per 8 bits a comma
+	IP{	IPv4	32bits		
 	
 		11111111.11111111.11111111.11111111
 
-		IPv6	128bits		per  bits a comma
+		IPv6	128bits		
 
 
 	TCP:	transmission control protocal.
