@@ -1,17 +1,17 @@
 ## hub vs switch
 
-hub:	low security('Cuz hacker can read info from it 他用廣播的方式傳送訊息  hacker 可以載其中一個地方偷訊息 )
-	easy to debug
-	relatively low to switch 
+hub	# low security('Cuz hacker can read info from it 他用廣播的方式傳送訊息  hacker 可以載其中一個地方偷訊息 )
+	# easy to debug
+	# relatively low to switch 
 
 
 
 
-switch: high security
+switch # high security
 
-	simultaneously
+       # simultaneously
 
-	host table
+       #host table
 
 	```
         Q:A-->C
