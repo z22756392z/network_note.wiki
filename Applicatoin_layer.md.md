@@ -2,7 +2,7 @@
 	
 ## protocal(!= 應用程式)
 
-### ex:http
+### Ex:http
 
 ```
 client	IE, google chrome, yahoo...
