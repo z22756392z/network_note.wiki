@@ -42,13 +42,13 @@ https(有加密) 443
 
 &emsp;ethernet&emsp;IP&emsp;&emsp;TCP/UDP&emsp;&emsp;Application&emsp;&emsp;FCS
 
-&emsp;|-------------------------------------------------|
+&emsp;|------------------------------------------------------|
 
 &emsp;frame訊框
 
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|----------|
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;|----------|
 
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;packet 封包
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;packet 封包
 
 etherent(網卡) :src(source) dst(desteration)
 
