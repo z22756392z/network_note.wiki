@@ -1,4 +1,4 @@
-teps to debug network
+# steps to debug network
 
 1. ping 127.0.0.1
 
