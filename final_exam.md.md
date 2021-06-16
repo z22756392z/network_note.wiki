@@ -2,9 +2,9 @@
 
 1.240.3.3.3 是那一類的位址(a) A  (b)B  (c)C  (d)D  (e)E 
 
-&emsp; A:(e)E 
+&emsp;A:(e)E 
 
-&emsp `Cuz:  E位址:  240~255	 
+&emsp;`Cuz:  E位址:  240~255	 
 
 填充題 
 
