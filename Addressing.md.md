@@ -57,12 +57,18 @@ etherent(網卡) :src(source) dst(desteration)
 # virtual host
 
 www.serve
+
 FTP serve
 
 sometime there are same application like www.a.com , www.b.com, www.c.com
+
 their port number are all the same 
+
 www.a.com(80)
+
 www.bcom(80)
+
 www.c.com(80)
+
  then virtual host is the one to identify message which to receive
  
