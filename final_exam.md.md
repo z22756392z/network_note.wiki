@@ -38,13 +38,20 @@
 
 &emsp;192.168.10.2 & 255.255.255.0 -> 192.168.10.0(network address
 
-&emsp;&emsp;不需要因為network address 一樣
+&emsp;&emsp;A:不需要因為network address 一樣
 
 &emsp;192.168.11.3 & 255.255.255.0 -> 192.168.11.0(network address
 
-&emsp;&emsp;要傳送到default gateway 因為network address 不一樣(192.168.10.0 != 192.168.11.0
+&emsp;&emsp;A:要傳送到default gateway然後再傳送 因為network address 不一樣(192.168.10.0 != 192.168.11.0
 
-4.請把192.168.10.0/24這個網路切割成8個子網路,請問切割後每個子網路位址,廣播位址,network mask,可用IP範圍為何? 
+4.請把192.168.10.0/24這個網路切割成8個子網路,請問切割後每個子網路位址,廣播位址,network mask,可用IP範圍為何?
+
+&emsp;256/8 = 32
+&emsp;192.168.10.0(network address),&emsp;&emsp;192.168.10.31
+&emsp;192.168.10.32(network address),&emsp;&emsp;192.168.10.63
+&emsp;192.168.10.64(network address),&emsp;&emsp;192.168.10.95
+&emsp;192.168.10.96(network address),&emsp;&emsp;192.168.10.127
+
 
 5.請把192.168.20.0/24和192.168.21.0/24合併,請問合併後的網路位址,廣播位址,network mask,可用IP範圍為何? 
 
