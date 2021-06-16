@@ -26,19 +26,19 @@
 
 連線導向的(Connection Oriented)傳輸協定
 
-&emps;&emps;&emps;&emps;&emps;&emps;&emps;所謂『連線導向的』(Connection Oriented)傳輸協定，是指
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;所謂『連線導向的』(Connection Oriented)傳輸協定，是指
 
-&emps;&emps;&emps;&emps;&emps;&emps;&emps;在封包傳送之前，必須先經過與對方建立連線之動作，當建
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;在封包傳送之前，必須先經過與對方建立連線之動作，當建
 
-&emps;&emps;&emps;&emps;&emps;&emps;&emps;立連線成功後，才能開始傳送資料給對方，等資料傳送完畢
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;立連線成功後，才能開始傳送資料給對方，等資料傳送完畢
 
-&emps;&emps;&emps;&emps;&emps;&emps;&emps;後，在關閉連線的一種傳輸方式
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;後，在關閉連線的一種傳輸方式
 
-&emps;&emps;&emps;&emps;&emps;&emps;&emps;例如平時我們生活中所使用的電話，若是要與對方通話之前
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;例如平時我們生活中所使用的電話，若是要與對方通話之前
 
-&emps;&emps;&emps;&emps;&emps;&emps;&emps;，必須先達成連線後，才能彼此進行通話，此屬於『連線導
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;，必須先達成連線後，才能彼此進行通話，此屬於『連線導
 
-&emps;&emps;&emps;&emps;&emps;&emps;&emps;向』(Connection Oriented)的傳輸協定
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;向』(Connection Oriented)的傳輸協定
 	
 同步傳輸(Synchronous Transmission)
 可靠的(Reliable)傳輸協定
