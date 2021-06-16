@@ -48,21 +48,21 @@
 
 &emsp;256/8 = 32
 
-&emsp;192.168.10.0(network address),  &emsp;&emsp;192.168.10.31
+&emsp;192.168.10.0(network address),  &emsp;&emsp;192.168.10.31&emsp;&emsp;0~31 = 32(1
 
-&emsp;192.168.10.32(network address), &emsp;&emsp;192.168.10.63
+&emsp;192.168.10.32(network address), &emsp;&emsp;192.168.10.63&emsp;&emsp;32~63 = 32(2
 
-&emsp;192.168.10.64(network address), &emsp;&emsp;192.168.10.95
+&emsp;192.168.10.64(network address), &emsp;&emsp;192.168.10.95&emsp;&emsp;64~95 = 32(3
 
-&emsp;192.168.10.96(network address), &emsp;&emsp;192.168.10.127
+&emsp;192.168.10.96(network address), &emsp;&emsp;192.168.10.127&emsp;&emsp;96~127 = 32(4
 
-&emsp;192.168.10.128(network address),&emsp;&emsp;192.168.10.159
+&emsp;192.168.10.128(network address),&emsp;&emsp;192.168.10.159&emsp;&emsp;128~159 = 32(5
 
-&emsp;192.168.10.160(network address),&emsp;&emsp;192.168.10.191
+&emsp;192.168.10.160(network address),&emsp;&emsp;192.168.10.191&emsp;&emsp;160~192 = 32(6
 
-&emsp;192.168.10.192(network address),&emsp;&emsp;192.168.10.221
+&emsp;192.168.10.192(network address),&emsp;&emsp;192.168.10.221&emsp;&emsp;192~221 = 32(7
 
-&emsp;192.168.10.224(network address),&emsp;&emsp;192.168.10.255
+&emsp;192.168.10.224(network address),&emsp;&emsp;192.168.10.255&emsp;&emsp;224~255 = 32(8
 
 
 5.請把192.168.20.0/24和192.168.21.0/24合併,請問合併後的網路位址,廣播位址,network mask,可用IP範圍為何? 
