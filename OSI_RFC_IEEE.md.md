@@ -39,9 +39,13 @@ IAB
 制定OSI 第一二層的單位 :IEEE(Institute of Electrical and Electronic Engineersf)
 
 data link:
+
 	wire	 802.3
+
 	wireless 802.11
+
 	bluetooth 802.15.1
+
 	ZigBee	  802.15.4
 	
 
