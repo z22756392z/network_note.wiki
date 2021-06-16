@@ -38,20 +38,6 @@ https(有加密) 443
 
 就是port number 而每port number都有對應的應用程式在接收
 
-
-
-&emsp;ethernet&emsp;IP&emsp;&emsp;TCP/UDP&emsp;&emsp;Application&emsp;&emsp;package&emsp;&emsp;FCS
-
-&emsp;|------------------------------------------------------------------------|
-
-&emsp;frame訊框
-
-
-
-etherent(網卡) :src(source) dst(desteration)
-
-
-
 # virtual host
 
 www.serve
@@ -68,5 +54,10 @@ www.bcom(80)
 
 www.c.com(80)
 
- then virtual host is the one to identify message which to receive
+then virtual host is the one to identify message which to receive
+
+---
+
+![image](https://github.com/z22756392z/network_note/blob/main/image/address.png)
+
  
