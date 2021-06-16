@@ -31,7 +31,8 @@ routers need to exchange routing information
 知道整個網路的狀況
 				
 當發生問題時 會自動改變路徑尋找最適
-``		
+
+```		
 		
 * RIP(Routing information Protocol;路由信息協議 ):
 			
