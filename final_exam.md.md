@@ -96,6 +96,8 @@
 
 &emsp;collision domain就是當丟出封包時會和那些裝置產生碰撞那些裝置就是相同的collision domain
 
-&emsp;像是橋接器與交換器均會有MAC Address Table 其中會記錄哪個網路位址(MAC address)位於哪一區段的資料，故能分割成獨立的碰撞領域
+&emsp;像是橋接器與交換器均會有MAC Address Table 
+
+&emsp;其中會記錄哪個網路位址(MAC address)位於哪一區段的資料，故能分割成獨立的碰撞領域
 
  
