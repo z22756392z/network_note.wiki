@@ -92,4 +92,10 @@
 
 6.請解釋broadcast domain跟collision domain 
 
+&emsp;對於廣播能能傳到的範圍叫做broadcast domain 而broadcast並不受到switch & bridge的阻絕 他會直接傳送到其他連接埠
+
+&emsp;collision domain就是當丟出封包時會和那些裝置產生碰撞那些裝置就是相同的collision domain
+
+&emsp;像是橋接器與交換器均會有MAC Address Table 其中會記錄哪個網路位址(MAC address)位於哪一區段的資料，故能分割成獨立的碰撞領域
+
  
