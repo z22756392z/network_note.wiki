@@ -11,7 +11,8 @@ switch: high security
 	simultaneously
 	host table
 	-----------------
-	Q:A-->C
+	```
+        Q:A-->C
 
 	A--->B
 	A--->C Find
@@ -21,8 +22,8 @@ switch: high security
 	Q:A-->C
 
 	A---->C
-
-
+  
+        ```
 	如何破解 安全防護:
 
 	把他的host table 灌爆 此時他就會像hub一樣每個地方都有 ex:A-->C 的訊息
