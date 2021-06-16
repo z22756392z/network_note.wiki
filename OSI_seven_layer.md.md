@@ -1,5 +1,3 @@
-* [OSI](OSI.md)
-
 * [Applicatoin layer](Applicatoin_layer.md)
 
 * [Presentation layer](Presentation_layer.md)
