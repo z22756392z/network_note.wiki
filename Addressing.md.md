@@ -42,7 +42,7 @@ https(有加密) 443
 
 &emsp;ethernet&emsp;IP&emsp;&emsp;TCP/UDP&emsp;&emsp;Application&emsp;&emsp;package&emsp;&emsp;FCS
 
-&emsp;|---------------------------------------------------------------|
+&emsp;|------------------------------------------------------------------------|
 
 &emsp;frame訊框
 
