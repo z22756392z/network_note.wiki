@@ -11,11 +11,13 @@
 	
 ### protocol
 
-* static routing		manually set the routing rules 
+* static routing 
+&emsp;&emsp;manually set the routing rules 
 		
 		
 		
-* dynamic routing:	routers need to exchange routing information
+* dynamic routing:	
+&emsp;&emsp;routers need to exchange routing information
 
 ```
 //Route
