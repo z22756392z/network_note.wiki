@@ -8,13 +8,16 @@ hub:	low security('Cuz hacker can read info from it 他用廣播的方式傳送�
 
 
 switch: high security
+
 	simultaneously
+
 	host table
-	-----------------
+
 	```
         Q:A-->C
 
 	A--->B
+
 	A--->C Find
 
 	A and C are connected
