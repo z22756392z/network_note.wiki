@@ -47,13 +47,21 @@
 4.請把192.168.10.0/24這個網路切割成8個子網路,請問切割後每個子網路位址,廣播位址,network mask,可用IP範圍為何?
 
 &emsp;256/8 = 32
-&emsp;192.168.10.0(network address), &emsp;&emsp;192.168.10.31
-&emsp;192.168.10.32(network address),&emsp;&emsp;192.168.10.63
-&emsp;192.168.10.64(network address),&emsp;&emsp;192.168.10.95
-&emsp;192.168.10.96(network address),&emsp;&emsp;192.168.10.127
+
+&emsp;192.168.10.0(network address),  &emsp;&emsp;192.168.10.31
+
+&emsp;192.168.10.32(network address), &emsp;&emsp;192.168.10.63
+
+&emsp;192.168.10.64(network address), &emsp;&emsp;192.168.10.95
+
+&emsp;192.168.10.96(network address), &emsp;&emsp;192.168.10.127
+
 &emsp;192.168.10.128(network address),&emsp;&emsp;192.168.10.159
+
 &emsp;192.168.10.160(network address),&emsp;&emsp;192.168.10.191
+
 &emsp;192.168.10.192(network address),&emsp;&emsp;192.168.10.221
+
 &emsp;192.168.10.224(network address),&emsp;&emsp;192.168.10.255
 
 
