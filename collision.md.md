@@ -1,1 +1,3 @@
+In the first mechanism, the transmission station will send out the actual packet after waiting for the silence period, while in the latter, the transmission station sends out an RTS packet to the receiving station and waits until the receiving station transmits a CTS packet before sending the actual packet data. If the CTS packet isn’t received within a certain period of time, the transmitting device resends the RTS packet.
+
 ![image](https://github.com/z22756392z/network_note/blob/main/image/collision.png)
