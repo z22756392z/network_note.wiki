@@ -27,12 +27,13 @@ class C:	  110NNNNNN ,NNNNNNNN,NNNNNNNN     	HHHHHHH
 
 
 
-				群播位元
+
 
 class D:	   1110MMMM.MMMMMMMM.MMMMMMMM.MMMMMMMM
-
-
 
 				預留位元
 
 class E:   	   1111RRR.RRRRRRRR.RRRRRRRR.RRRRRRRR
+
+
+				群播位元
