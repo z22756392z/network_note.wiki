@@ -1,6 +1,6 @@
 * [step to debug network](step_to_debug_network.md)
 
-* [Requirement for access internet](What_is needed_to_get_online.md)
+* [Requirement for access internet]Requirement.md)
 
 * [hub vs switch](hub_vs_switch.md)
 
