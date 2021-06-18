@@ -4,6 +4,8 @@
 
 * [modulation&&demodulation](modulation_demodulation.md)
 
+* [類比轉數位訊號 && bps](類比轉數位訊號_bps.md)
+
 * [multiplexing](multiplexing.md)
 
 * [hub vs switch](hub_vs_switch.md)
