@@ -13,17 +13,17 @@ Packet size < RTS threshold(2347): DATA/ACK
 
 ---------RTS/CTS 是否開啟tips
 
-Monitor the wireless network for collisions: 
+Monitor the wireless network for collisions
 ```
 	If there are a large number of collisions and users are far apart, then activate the RTS/CTS in user setup screens. After an RTS frame is received from a user’s radio NIC, the access point will respond with a CTS frame.
 ``
 
-Check user mobility: 
+Check user mobility
 ```
 	A highly mobile user can remain hidden for a short time period during testing, then get closer to other stations most of the time. If collisions occur between users within range of each other, the issue may be the result of RF interference or high network utilization.
 
 ```
-Check for hidden station problem:
+Check for hidden station problem
 ```
 	 In several instances, enabling RTS/CTS in the access point is of no use if the hidden station issue doesn’t exist from the access point perspective. All stations with valid associations are in range and not hidden from the access point; forcing the access point to implement the RTS/CTS connection will reduce throughput. That’s why a network administrator is recommended to focus on using RTS/CTS in the NICs to improve network performance. If there is no hidden node problem, then changing the threshold may not improve performance.
 
