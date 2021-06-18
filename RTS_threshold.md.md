@@ -1,4 +1,4 @@
-RTS/CTS/ACK
+## RTS/CTS/ACK
 
 
 Packet size > RTS threshold: RTS/CTS/Data/ACK
@@ -11,13 +11,14 @@ Packet size < RTS threshold(2347): DATA/ACK
 
 
 
----------RTS/CTS 是否開啟tips
+---------
+## RTS/CTS 是否開啟tips
 
 Monitor the wireless network for collisions
 
 ```
     If there are a large number of collisions and users are far apart, then activate the RTS/CTS in user setup screens. After an RTS frame is received from a user’s radio NIC, the access point will respond with a CTS frame.
-``
+```
 
 Check user mobility
 
