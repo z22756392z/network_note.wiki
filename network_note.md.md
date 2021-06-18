@@ -12,6 +12,8 @@
 
 * [multiplexing](multiplexing.md)
 
+* [telephony](telephony.md)
+
 * [Bridge](Bridge.md)
 
 * [OSI & RFC & IEEE](OSI_RFC_IEEE.md)
