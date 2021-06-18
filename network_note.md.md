@@ -2,6 +2,10 @@
 
 * [Requirement for accessing internet](Requirement.md)
 
+* [modulation&&demodulation](modulation_demodulation.md)
+
+* [multiplexing](multiplexing.md)
+
 * [hub vs switch](hub_vs_switch.md)
 
 * [Bridge](Bridge.md)
@@ -23,5 +27,3 @@
 * [IPv4 && IPv6](IPv4_IPv6.md)
 
 * [Network address && classless](Network_address.md)
-
-* [multiplexing](multiplexing.md)
