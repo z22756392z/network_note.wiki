@@ -28,11 +28,23 @@
 
 ---
 
+### example 1
+
 ![image](https://github.com/z22756392z/network_note/blob/main/image/network_address_6.jpg)
+
+---
+
+## Supernetting
 
 ![image](https://github.com/z22756392z/network_note/blob/main/image/network_address_7.jpg)
 
+---
+
+### example 1
+
 ![image](https://github.com/z22756392z/network_note/blob/main/image/network_address_8.jpg)
+
+---
 
 ![image](https://github.com/z22756392z/network_note/blob/main/image/network_address_9.jpg)
 
